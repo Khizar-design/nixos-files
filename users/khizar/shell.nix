@@ -10,6 +10,9 @@
       autosuggestion.enable = true;
       syntaxHighlighting.enable = true;
 
+      # LifeOS: launch Claude with the LifeOS system prompt appended (plain `claude` stays vanilla)
+      shellAliases.lifeos = ''bun "$HOME/.claude/LIFEOS/TOOLS/lifeos.ts" -s "$HOME/.claude/LIFEOS/LIFEOS_SYSTEM_PROMPT.md"'';
+
       oh-my-zsh = {
         enable = true;
         plugins = [

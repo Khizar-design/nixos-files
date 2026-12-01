@@ -33,6 +33,8 @@ in
     {
       nixpkgs.config.allowUnfree = true;
       programs.zsh.enable = true;
+      # Run prebuilt dynamic binaries (Hermes installer's pinned uv, Python, Node)
+      programs.nix-ld.enable = true;
       environment.systemPackages = cfg.extra;
 
       nixpkgs.overlays = [
@@ -185,6 +187,14 @@ in
       environment.systemPackages = with pkgs; [
         claude-code
         lmstudio
+
+        # LifeOS capabilities (Doctor): work system, hook JSON, media, YouTube, images, Fabric
+        gh
+        jq
+        ffmpeg
+        yt-dlp
+        imagemagick
+        fabric-ai
       ];
     })
 
