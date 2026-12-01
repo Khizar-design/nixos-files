@@ -151,6 +151,7 @@ in
     (lib.mkIf cfg.dev.enable {
       environment.systemPackages = with pkgs; [
         nodejs_22
+        bun
         pnpm
         python3
         gnumake
