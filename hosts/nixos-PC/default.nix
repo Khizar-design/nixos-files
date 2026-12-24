@@ -22,7 +22,11 @@
   khizar.features = {
     gaming.enable = true;
     winapps.enable = true;
-    razer.enable = true;
+    razer = {
+      enable = true;
+      dpi = 800;
+      pollRate = 8000;
+    };
   };
 
   services.blueferry.enable = true;
