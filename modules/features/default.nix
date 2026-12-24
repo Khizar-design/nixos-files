@@ -9,7 +9,7 @@
     ./laptop.nix
     ./sunshine.nix
     ./winapps.nix
-    ./openlogi.nix
+    ./razer.nix
     ./noctalia-greeter.nix
   ];
 }

@@ -21,7 +21,7 @@
     laptop.enable = true;
     sunshine.enable = true;
     noctaliaGreeter.enable = true;
-    openlogi.enable = true;
+    razer.enable = true;
   };
 
   services.blueferry.enable = true;

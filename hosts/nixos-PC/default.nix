@@ -22,7 +22,7 @@
   khizar.features = {
     gaming.enable = true;
     winapps.enable = true;
-    openlogi.enable = true;
+    razer.enable = true;
   };
 
   services.blueferry.enable = true;
