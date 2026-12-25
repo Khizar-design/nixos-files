@@ -7,6 +7,7 @@
     ./apps.nix
     ./activitywatch.nix
     ./compositors
+    ./mangohud.nix
   ];
 
   home.username = "khizar";

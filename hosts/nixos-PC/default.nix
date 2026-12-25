@@ -27,6 +27,10 @@
       dpi = 800;
       pollRate = 8000;
     };
+    cooling = {
+      enable = true;
+      msiNct6687 = true; # MSI B650 Gaming Plus WiFi: Nuvoton NCT6687D
+    };
   };
 
   services.blueferry.enable = true;

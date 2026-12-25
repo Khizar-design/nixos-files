@@ -11,5 +11,6 @@
     ./winapps.nix
     ./razer.nix
     ./noctalia-greeter.nix
+    ./cooling.nix
   ];
 }
